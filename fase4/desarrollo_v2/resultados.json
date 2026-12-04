@@ -1,0 +1,352 @@
+{
+  "hek_blinded": {
+    "best_case_upper_95": 0.036308782091904246,
+    "candidate_slots": 243,
+    "excess_rows": 43,
+    "minimum_error_free_passes": 59,
+    "minimum_share": 0.7283950617283951,
+    "potential_panels": 81,
+    "small_groups": 276,
+    "unresolved_identifiers": 38
+  },
+  "studies": {
+    "CYP2C9": {
+      "activity_cutoff": 0.6122633239999999,
+      "fit_positions": 169,
+      "fit_rows": 2418,
+      "groups": {
+        "additional_3": {
+          "cohort_id": "DEV-V2/CYP2C9/additional/3",
+          "control": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 20,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 11,
+              "rejects": 6,
+              "resolved_share": 0.45945945945945943
+            },
+            "evaluable_passes": 30,
+            "false_pass_rate_upper_95": 0.09503385285530414,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.5405405405405403,
+            "passes": 30,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 7,
+            "resolved": 37,
+            "resolved_evaluable": 37
+          },
+          "eligible": 37,
+          "evaluable": 37,
+          "guided": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 25,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 8,
+              "rejects": 4,
+              "resolved_share": 0.32432432432432434
+            },
+            "evaluable_passes": 30,
+            "false_pass_rate_upper_95": 0.09503385285530414,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.675675675675676,
+            "passes": 30,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 7,
+            "resolved": 37,
+            "resolved_evaluable": 37
+          },
+          "relative_saving": -0.05319148936170204,
+          "relative_saving_lower_95": -0.0957446808510638,
+          "success": false
+        },
+        "check_3": {
+          "cohort_id": "DEV-V2/CYP2C9/check/3",
+          "control": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 70,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 52,
+              "rejects": 6,
+              "resolved_share": 0.453125
+            },
+            "evaluable_passes": 114,
+            "false_pass_rate_upper_95": 0.025936082013628448,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.546875,
+            "passes": 114,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 14,
+            "resolved": 128,
+            "resolved_evaluable": 128
+          },
+          "eligible": 128,
+          "evaluable": 128,
+          "guided": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 79,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 44,
+              "rejects": 5,
+              "resolved_share": 0.3828125
+            },
+            "evaluable_passes": 114,
+            "false_pass_rate_upper_95": 0.025936082013628448,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.6171875,
+            "passes": 114,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 14,
+            "resolved": 128,
+            "resolved_evaluable": 128
+          },
+          "relative_saving": -0.027607361963190247,
+          "relative_saving_lower_95": -0.050000000000000044,
+          "success": false
+        },
+        "check_6": {
+          "cohort_id": "DEV-V2/CYP2C9/check/6",
+          "control": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 96,
+              "budget": 4,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 26,
+              "rejects": 6,
+              "resolved_share": 0.25
+            },
+            "evaluable_passes": 118,
+            "false_pass_rate_upper_95": 0.025068007442686772,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 4.9609375,
+            "passes": 118,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 10,
+            "resolved": 128,
+            "resolved_evaluable": 128
+          },
+          "eligible": 128,
+          "evaluable": 128,
+          "guided": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 96,
+              "budget": 4,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 27,
+              "rejects": 5,
+              "resolved_share": 0.25
+            },
+            "evaluable_passes": 118,
+            "false_pass_rate_upper_95": 0.025068007442686772,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 5.0546875,
+            "passes": 118,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 10,
+            "resolved": 128,
+            "resolved_evaluable": 128
+          },
+          "relative_saving": -0.018897637795275646,
+          "relative_saving_lower_95": -0.036977491961414755,
+          "success": false
+        }
+      },
+      "transitions_six_to_three": {
+        "pass_to_pass": 111,
+        "pass_to_reject": 7,
+        "reject_to_pass": 3,
+        "reject_to_reject": 7
+      }
+    },
+    "PTEN": {
+      "activity_cutoff": -0.33394995,
+      "fit_positions": 140,
+      "fit_rows": 1861,
+      "groups": {
+        "additional_3": {
+          "cohort_id": "DEV-V2/PTEN/additional/3",
+          "control": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 10,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 5,
+              "rejects": 0,
+              "resolved_share": 0.33333333333333337
+            },
+            "evaluable_passes": 15,
+            "false_pass_rate_upper_95": 0.18103627252208468,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.6666666666666665,
+            "passes": 15,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 0,
+            "resolved": 15,
+            "resolved_evaluable": 15
+          },
+          "eligible": 15,
+          "evaluable": 15,
+          "guided": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 9,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 6,
+              "rejects": 0,
+              "resolved_share": 0.4
+            },
+            "evaluable_passes": 15,
+            "false_pass_rate_upper_95": 0.18103627252208468,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.6,
+            "passes": 15,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 0,
+            "resolved": 15,
+            "resolved_evaluable": 15
+          },
+          "relative_saving": 0.025000000000000022,
+          "relative_saving_lower_95": 0.0,
+          "success": false
+        },
+        "check_3": {
+          "cohort_id": "DEV-V2/PTEN/check/3",
+          "control": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 62,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 42,
+              "rejects": 3,
+              "resolved_share": 0.42056074766355145
+            },
+            "evaluable_passes": 98,
+            "false_pass_rate_upper_95": 0.030106198694773118,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.5794392523364484,
+            "passes": 98,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 9,
+            "resolved": 107,
+            "resolved_evaluable": 107
+          },
+          "eligible": 107,
+          "evaluable": 107,
+          "guided": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 61,
+              "budget": 2,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 45,
+              "rejects": 1,
+              "resolved_share": 0.4299065420560748
+            },
+            "evaluable_passes": 98,
+            "false_pass_rate_upper_95": 0.030106198694773118,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 2.5700934579439254,
+            "passes": 98,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 9,
+            "resolved": 107,
+            "resolved_evaluable": 107
+          },
+          "relative_saving": 0.0036231884057971175,
+          "relative_saving_lower_95": -0.021818181818181737,
+          "success": false
+        },
+        "check_6": {
+          "cohort_id": "DEV-V2/PTEN/check/6",
+          "control": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 86,
+              "budget": 4,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 17,
+              "rejects": 4,
+              "resolved_share": 0.19626168224299068
+            },
+            "evaluable_passes": 97,
+            "false_pass_rate_upper_95": 0.030411804036931105,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 5.177570093457944,
+            "passes": 97,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 10,
+            "resolved": 107,
+            "resolved_evaluable": 107
+          },
+          "eligible": 107,
+          "evaluable": 107,
+          "guided": {
+            "abstentions": 0,
+            "at_budget": {
+              "abstentions": 88,
+              "budget": 4,
+              "false_passes": 0,
+              "false_rejects": 0,
+              "passes": 15,
+              "rejects": 4,
+              "resolved_share": 0.17757009345794394
+            },
+            "evaluable_passes": 97,
+            "false_pass_rate_upper_95": 0.030411804036931105,
+            "false_passes_observed": 0,
+            "false_rejects_observed": 0,
+            "mean_cost": 5.177570093457944,
+            "passes": 97,
+            "passes_with_indeterminate_reference": 0,
+            "rejects": 10,
+            "resolved": 107,
+            "resolved_evaluable": 107
+          },
+          "relative_saving": 0.0,
+          "relative_saving_lower_95": -0.012939001848428777,
+          "success": false
+        }
+      },
+      "transitions_six_to_three": {
+        "pass_to_pass": 93,
+        "pass_to_reject": 4,
+        "reject_to_pass": 5,
+        "reject_to_reject": 5
+      }
+    }
+  }
+}
