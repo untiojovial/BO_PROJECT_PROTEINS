@@ -1,0 +1,22 @@
+{
+  "index_sha256": "f8bf7fb47302174b8137368c82c91e83bc784bd9ea5088360e82351f2c9fc0f6",
+  "rows": 600,
+  "allocation": {
+    "candidate_test": 18,
+    "position_too_small": 544,
+    "unresolved_identifier": 38
+  },
+  "positions_by_size": {
+    "1": 100,
+    "2": 88,
+    "3": 52,
+    "4": 18,
+    "5": 8,
+    "6": 3
+  },
+  "max_independent_positions": 3,
+  "upper_false_pass_95_if_all_pass_and_zero_errors": 0.6315968501359612,
+  "minimum_independent_error_free_passes_for_upper_below_5_percent": 59,
+  "second_cohort_roster": null,
+  "release_authorized": false
+}

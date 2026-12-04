@@ -1,0 +1,99 @@
+{
+  "hek": {
+    "distinct_positions_among_simple": 269,
+    "measurement_format_counts": {
+      "absolute_increase_pct_wt": {
+        "N/A": 228,
+        "numeric_leading": 372
+      },
+      "baseline_activity": {
+        "BLD": 299,
+        "numeric_leading": 301
+      },
+      "baseline_pct_wt": {
+        "N/A": 299,
+        "numeric_leading": 301
+      },
+      "fold_over_baseline": {
+        "N/A": 228,
+        "NC": 75,
+        "numeric_leading": 297
+      },
+      "treated_activity": {
+        "BLD": 227,
+        "numeric_leading": 373
+      },
+      "treated_pct_wt": {
+        "N/A": 227,
+        "numeric_leading": 373
+      }
+    },
+    "other_identifiers_after_footnote_removal": 38,
+    "rows": 600,
+    "sha256": "7bb86dac78c8d3f08709a4195d10f12e86bd1739ff748cf087419501229d0f9c",
+    "simple_after_footnote_removal": 562,
+    "simple_literal": 556,
+    "unique_nucleotide_strings": 600,
+    "unique_protein_strings": 600
+  },
+  "proteingym": {
+    "assays": [
+      {
+        "DMS_id": "P53_HUMAN_Giacomelli_2018_Null_Etoposide",
+        "DMS_number_multiple_mutants": "0",
+        "DMS_number_single_mutants": "7467",
+        "DMS_total_number_mutants": "7467",
+        "raw_DMS_phenotype_name": "A549_p53NULL_Etoposide_Z-score",
+        "region_mutated": "1-393",
+        "selection_assay": "drug resistance (nutlin-3, etoposide)"
+      },
+      {
+        "DMS_id": "P53_HUMAN_Giacomelli_2018_Null_Nutlin",
+        "DMS_number_multiple_mutants": "0",
+        "DMS_number_single_mutants": "7467",
+        "DMS_total_number_mutants": "7467",
+        "raw_DMS_phenotype_name": "A549_p53NULL_Nutlin-3_Z-score",
+        "region_mutated": "1-393",
+        "selection_assay": "drug resistance (nutlin-3, etoposide)"
+      },
+      {
+        "DMS_id": "P53_HUMAN_Giacomelli_2018_WT_Nutlin",
+        "DMS_number_multiple_mutants": "0",
+        "DMS_number_single_mutants": "7467",
+        "DMS_total_number_mutants": "7467",
+        "raw_DMS_phenotype_name": "A549_p53WT_Nutlin-3_Z-score",
+        "region_mutated": "1-393",
+        "selection_assay": "drug resistance (nutlin-3, etoposide)"
+      },
+      {
+        "DMS_id": "P53_HUMAN_Kotler_2018",
+        "DMS_number_multiple_mutants": "0",
+        "DMS_number_single_mutants": "1048",
+        "DMS_total_number_mutants": "1048",
+        "raw_DMS_phenotype_name": "RFS_H1299",
+        "region_mutated": "102-292",
+        "selection_assay": "growth"
+      },
+      {
+        "DMS_id": "RASK_HUMAN_Weng_2022_abundance",
+        "DMS_number_multiple_mutants": "22946",
+        "DMS_number_single_mutants": "3066",
+        "DMS_total_number_mutants": "26012",
+        "raw_DMS_phenotype_name": "fitness",
+        "region_mutated": "2-188",
+        "selection_assay": "Yeast growth"
+      },
+      {
+        "DMS_id": "RASK_HUMAN_Weng_2022_binding-DARPin_K55",
+        "DMS_number_multiple_mutants": "21789",
+        "DMS_number_single_mutants": "3084",
+        "DMS_total_number_mutants": "24873",
+        "raw_DMS_phenotype_name": "fitness",
+        "region_mutated": "2-188",
+        "selection_assay": "Yeast growth"
+      }
+    ],
+    "release": "PG_v1.2",
+    "sha256": "a2c9616c72e770478cfdec92b503541f713723ec79530e3d9dd8d17015efceb5"
+  }
+}
