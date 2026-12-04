@@ -1,0 +1,96 @@
+{
+  "CYP2C9": {
+    "additional_positions": 37,
+    "check_positions": 128,
+    "fit_positions": 169,
+    "groups": {
+      "additional_3": {
+        "control_queries": 94,
+        "equal": 32,
+        "fixed_passes": 31,
+        "free_passes": 30,
+        "guided_cheaper": 0,
+        "guided_costlier": 5,
+        "guided_queries": 99,
+        "one_swap_passes": 30,
+        "placebo_fixed_rejects": 0,
+        "placebo_free_rejects": 0,
+        "positions": 37
+      },
+      "check_3": {
+        "control_queries": 326,
+        "equal": 109,
+        "fixed_passes": 116,
+        "free_passes": 114,
+        "guided_cheaper": 5,
+        "guided_costlier": 14,
+        "guided_queries": 335,
+        "one_swap_passes": 114,
+        "placebo_fixed_rejects": 0,
+        "placebo_free_rejects": 0,
+        "positions": 128
+      },
+      "check_6": {
+        "control_queries": 635,
+        "equal": 97,
+        "fixed_passes": 122,
+        "free_passes": 118,
+        "guided_cheaper": 10,
+        "guided_costlier": 21,
+        "guided_queries": 647,
+        "one_swap_passes": 119,
+        "placebo_fixed_rejects": 0,
+        "placebo_free_rejects": 0,
+        "positions": 128
+      }
+    },
+    "selection_positions": 126
+  },
+  "PTEN": {
+    "additional_positions": 15,
+    "check_positions": 107,
+    "fit_positions": 140,
+    "groups": {
+      "additional_3": {
+        "control_queries": 40,
+        "equal": 14,
+        "fixed_passes": 15,
+        "free_passes": 15,
+        "guided_cheaper": 1,
+        "guided_costlier": 0,
+        "guided_queries": 39,
+        "one_swap_passes": 15,
+        "placebo_fixed_rejects": 0,
+        "placebo_free_rejects": 0,
+        "positions": 15
+      },
+      "check_3": {
+        "control_queries": 276,
+        "equal": 90,
+        "fixed_passes": 105,
+        "free_passes": 98,
+        "guided_cheaper": 9,
+        "guided_costlier": 8,
+        "guided_queries": 275,
+        "one_swap_passes": 98,
+        "placebo_fixed_rejects": 0,
+        "placebo_free_rejects": 0,
+        "positions": 107
+      },
+      "check_6": {
+        "control_queries": 554,
+        "equal": 90,
+        "fixed_passes": 106,
+        "free_passes": 97,
+        "guided_cheaper": 8,
+        "guided_costlier": 9,
+        "guided_queries": 554,
+        "one_swap_passes": 100,
+        "placebo_fixed_rejects": 0,
+        "placebo_free_rejects": 5,
+        "positions": 107
+      }
+    },
+    "selection_positions": 105
+  }
+}
